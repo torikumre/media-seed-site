@@ -884,3 +884,29 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 /* Labels on black are white; no decorative underlines under numbers */
 .invite-card .eyebrow,.invite-tag,.visit-out .visit-head,.wiring .wire-step{color:var(--white)!important}
 .process-number:after,.steps-list li>span:after{display:none!important}
+
+/* ===== Growth ladder v2: matches the cards (soft header, hairlines, Arial) ===== */
+.ladder-scroll{border:1px solid var(--rule)!important;border-radius:10px!important;overflow:hidden!important;background:var(--white)}
+.ladder table{border:0!important;border-radius:0!important;border-collapse:collapse;width:100%}
+.ladder thead th,.ladder thead tr{background:var(--soft)!important;color:var(--ink)!important;border-bottom:1px solid var(--rule)!important}
+.ladder thead th:first-child{color:var(--muted)!important;font-weight:400!important}
+.ladder-stage{font-family:var(--sans)!important;font-size:var(--fs-small)!important;font-weight:700!important;color:var(--ink)!important;line-height:1.3!important;white-space:nowrap}
+.ladder-price{font-family:var(--sans)!important;font-size:var(--fs-label)!important;font-weight:400!important;color:var(--muted)!important;white-space:nowrap}
+.ladder tbody th{font-family:var(--sans)!important;font-size:var(--fs-small)!important;font-weight:700!important;color:var(--ink)!important}
+.ladder tbody tr:nth-child(even) td,.ladder tbody tr:nth-child(even) th{background:var(--white)!important}
+.ladder tbody tr+tr th,.ladder tbody tr+tr td{border-top:1px solid var(--rule)!important}
+.ladder th,.ladder td{border-left:0!important;border-right:0!important;border-bottom:0!important}
+.ladder td small{font-size:var(--fs-label)!important;color:var(--muted)!important}
+@media(max-width:760px){
+  .ladder thead th{padding:12px 2px!important}
+  .ladder tbody th{padding:14px 12px 2px!important;white-space:nowrap;overflow:hidden;text-overflow:clip}
+  .ladder tbody tr:last-child th{white-space:normal}
+  .ladder td{padding:6px 2px 14px!important;border-top:0!important}
+  .ladder td small{white-space:normal;text-wrap:balance}
+}
+/* Placeholder titles stay on one line */
+.placeholder-title{white-space:nowrap}
+.trade-proof-card .placeholder-title{white-space:normal;text-wrap:balance}
+
+/* Buttons never wait on an animation: always visible right away */
+.button,.hero-actions,.final-actions,.pricing-actions,.contact-choice,.rv:has(> .button),.mobile-sticky-cta{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important;animation:none!important;transition-property:background-color,color,border-color!important}
