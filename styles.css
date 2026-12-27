@@ -854,3 +854,8 @@ main h2,.final-cta h2,.page-cta h2,.why-section h2,.proof-card h2{font-size:var(
 .placeholder-kicker,.placeholder-note{-webkit-text-stroke:0;border:0}
 .eyebrow,.tier-tag,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage{width:fit-content!important;align-self:flex-start;justify-self:start}
 .text-link strong,.footer a strong{font-weight:700}
+.eyebrow,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage{display:block!important}
+.tier-tag{display:inline-block!important;border:1px solid var(--ink)!important;padding:3px 7px!important;-webkit-text-stroke:0}
+.nowrap{white-space:nowrap}
+.growth-stage,.growth-stage span{border-bottom-width:2px!important}
+.growth-stage span{border-bottom:0!important;padding:0!important}
