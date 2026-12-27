@@ -868,3 +868,19 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 /* ===== LETTER SPACING: one setting everywhere (normal) ===== */
 *,*::before,*::after{}
 *,*::before,*::after{letter-spacing:normal!important}
+
+/* Labels always on their own line; plan chips boxed; 501(c)(3) kept together */
+.eyebrow,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage{display:block!important}
+.tier-tag{display:inline-block!important;border:1px solid var(--ink)!important;padding:3px 7px!important}
+.nowrap{white-space:nowrap}
+.growth-stage{border-bottom-width:2px!important}
+.growth-stage span{border-bottom:0!important;padding:0!important}
+.growth-stage strong{font-weight:700}
+.rm-tag{color:var(--ink)!important}
+
+/* No underlines on labels: underlines are for links only */
+.eyebrow,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage,.growth-stage span,.background-intro>p.eyebrow,.founder-copy>p.eyebrow,.why-section>p.eyebrow,.section-intro.eyebrow{border-bottom:0!important;padding-bottom:0!important}
+.footer .eyebrow,footer .eyebrow{font-weight:700!important}
+/* Labels on black are white; no decorative underlines under numbers */
+.invite-card .eyebrow,.invite-tag,.visit-out .visit-head,.wiring .wire-step{color:var(--white)!important}
+.process-number:after,.steps-list li>span:after{display:none!important}
