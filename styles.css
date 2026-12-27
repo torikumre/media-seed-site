@@ -843,3 +843,14 @@ main h2,.final-cta h2,.page-cta h2,.why-section h2,.proof-card h2{font-size:var(
 
 /* Labels: regular weight, no bold (style guide v3) */
 .eyebrow,.tier-tag,.placeholder-kicker,.placeholder-note,.caption-example,.control-caption,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage,.ladder thead th:first-child,.background-intro>p.eyebrow,.founder-copy>p.eyebrow,.why-section>p.eyebrow,.section-intro.eyebrow,.caption-example strong,.clip-card p strong{font-weight:400!important}
+
+/* Labels v4: medium weight, ink, short butter underline so they stand out without heavy bold */
+.eyebrow,.tier-tag,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage,.background-intro>p.eyebrow,.founder-copy>p.eyebrow,.why-section>p.eyebrow,.section-intro.eyebrow{
+  display:inline-block;width:auto;max-width:100%;
+  color:var(--ink)!important;font-weight:400!important;-webkit-text-stroke:.35px currentColor;
+  padding-bottom:4px;border-bottom:2px solid var(--butter);letter-spacing:.02em!important}
+.invite-card .eyebrow,.invite-tag,.visit-out .visit-head,.wiring .wire-step,.rm-tag{color:var(--butter)!important}
+.vet-bad .vet-label{color:var(--muted)!important;border-bottom-color:var(--rule)}
+.placeholder-kicker,.placeholder-note{-webkit-text-stroke:0;border:0}
+.eyebrow,.tier-tag,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage{width:fit-content!important;align-self:flex-start;justify-self:start}
+.text-link strong,.footer a strong{font-weight:700}
