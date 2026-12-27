@@ -913,3 +913,5 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 
 /* Phone CTA bar always stays on screen */
 @media(max-width:760px){.mobile-sticky-cta{display:flex!important}body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}}
+/* Homepage has no bottom CTA bar, so no extra bottom space */
+@media(max-width:760px){body:not(:has(.mobile-sticky-cta)){padding-bottom:0}}
