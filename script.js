@@ -37,9 +37,7 @@ document.querySelector('.dialog-sound')?.addEventListener('click', event => {
 
 const stickyCta = document.querySelector('.mobile-sticky-cta');
 const heroSection = document.querySelector('.hero, .page-hero');
-if (stickyCta && heroSection && 'IntersectionObserver' in window) {
-  new IntersectionObserver(([entry]) => stickyCta.classList.toggle('is-visible', !entry.isIntersecting), { threshold: 0 }).observe(heroSection);
-}
+if (stickyCta) stickyCta.classList.add('is-visible');
 
 const contactForm = document.querySelector('[data-contact-form]');
 if (contactForm) {
