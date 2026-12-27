@@ -868,3 +868,10 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 /* ===== LETTER SPACING: one setting everywhere (normal) ===== */
 *,*::before,*::after{}
 *,*::before,*::after{letter-spacing:normal!important}
+
+/* Labels always on their own line; plan chips boxed; 501(c)(3) kept together */
+.eyebrow,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage{display:block!important}
+.tier-tag{display:inline-block!important;border:1px solid var(--ink)!important;padding:3px 7px!important}
+.nowrap{white-space:nowrap}
+.growth-stage{border-bottom-width:2px!important}
+.growth-stage span{border-bottom:0!important;padding:0!important}
