@@ -763,3 +763,49 @@ div.steps-invite:hover{background:var(--ink)}
 /* Ladder: clip everything to the rounded frame */
 .ladder-scroll{border-radius:10px;isolation:isolate}
 .ladder table{border-radius:8px}
+
+/* ===================== TYPE SYSTEM =====================
+   Serif (headings only): H1 page headline · H2 section header · H3 card/step title (22px)
+   Sans:  Lede 20px (18 on phones) · Body 16px · Small 14px · Label 11px caps
+   Numbers/prices: serif italic 20px for step numbers · sans 32px for prices
+   ====================================================== */
+:root{--fs-h3:22px;--fs-lede:20px;--fs-body:16px;--fs-small:14px;--fs-label:11px}
+@media(max-width:760px){:root{--fs-lede:18px;--fs-h3:20px}}
+.footer-learn{margin-top:2px}
+/* H3: one card/step title style */
+main h3,.tier-label,.roadmap h3,.founder-copy h3,.placeholder-title,.ladder-stage{font-family:var(--serif)!important;font-size:var(--fs-h3)!important;font-weight:700!important;font-style:normal!important;line-height:1.25!important;letter-spacing:-.01em!important}
+/* Step numbers */
+.rm-node,.inside-number,.steps-invite-num{font-family:var(--serif)!important;font-style:italic!important;font-weight:600!important;font-size:20px!important}
+/* Lede */
+.hero-subhead,.why-section>p,.background-intro>p,.page-lede,.invite-roots,.invite-lede,.section-intro{font-family:var(--sans)!important;font-size:var(--fs-lede)!important;font-weight:400!important;font-style:normal!important;line-height:1.5!important}
+.invite-roots{color:#b5b5b5!important}
+/* Body */
+main p:not([class]),.invite-copy>p:not([class]),.proof-reassurance,.proof-assure,.invite-payroll,.invite-start,.invite-list span,.invite-list strong,.inside-item p,.roadmap p,.founder-copy>p,.learn-instead p,.experience-row span,.experience-row strong,.visit-box li,.tier-card li,.tier-pitch,.vet li strong,.wire-box strong,.deliverables li,.trade-directory p{font-family:var(--sans)!important;font-size:var(--fs-body)!important;font-style:normal!important;line-height:1.55!important}
+.experience-row strong,.invite-list strong,.vet li strong,.wire-box strong,.proof-assure,.invite-payroll{font-weight:700!important}
+/* Small */
+.text-link,.button,.clip-caption,.section-aside,.invite-note,.wire-box span,.wire-caption,.vet li span:not(.vet-node),.ladder td small,.ladder-price,.ladder tbody th,.plan-details summary,details summary,.footer-founder,.contact-choice-book{font-family:var(--sans)!important;font-size:var(--fs-small)!important;font-style:normal!important}
+.invite-note{line-height:1.6!important}
+/* Label (caps) */
+.eyebrow,.tier-tag,.placeholder-kicker,.placeholder-note,.caption-example,.control-caption,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage,.ladder thead th:first-child,.vet-node{font-family:var(--sans)!important;font-size:var(--fs-label)!important;font-weight:600!important;font-style:normal!important;letter-spacing:.14em!important;text-transform:uppercase}
+.vet-node{letter-spacing:0!important}
+/* Prices */
+.price{font-size:32px!important}
+.price span{font-size:var(--fs-small)!important}
+
+/* Arrow icons (replace emoji arrows) */
+.ic-arrow{display:inline-block;width:1em;height:1em;margin-left:.15em;vertical-align:-.12em;stroke:currentColor;flex:0 0 auto}
+.ticker .ic-arrow{width:13px;height:13px;vertical-align:-1px}
+
+/* Type system: remaining stragglers */
+.trade-pills a,.final-actions a:not(.button),.final-cta .contact-links a{font-size:var(--fs-small)!important}
+.final-cta>div>p:not(.eyebrow),.ladder tbody th{font-family:var(--sans)!important;font-size:var(--fs-body)!important;font-weight:400}
+.ladder tbody th{font-weight:700!important}
+.contact-form label{font-family:var(--sans)!important;font-size:var(--fs-small)!important;font-weight:600}
+.contact-form .optional{font-size:inherit!important}
+.form-note,.term-note,.process-footnote{font-family:var(--sans)!important;font-size:var(--fs-small)!important}
+.form-sent p:not(.eyebrow),.contact-direct p,.contact-direct a,.market-note,.market-note strong{font-family:var(--sans)!important;font-size:var(--fs-body)!important}
+.town-list{font-family:var(--sans)!important;font-size:var(--fs-lede)!important}
+main p strong{font-size:inherit}
+.trade-proof-card strong,.trades-section p strong{font-size:var(--fs-small)!important}
+.process-number{font-size:20px!important}
+.background-intro>p.eyebrow,.founder-copy>p.eyebrow,.why-section>p.eyebrow,.section-intro.eyebrow{font-size:var(--fs-label)!important;font-weight:600!important;letter-spacing:.14em!important;line-height:1.4!important}
