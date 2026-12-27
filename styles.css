@@ -840,3 +840,6 @@ main h2,.final-cta h2,.page-cta h2,.why-section h2,.proof-card h2{font-size:var(
 .placeholder-kicker,.placeholder-note{color:var(--muted)!important}
 .ladder-price,.invite-list li span,.invite-note,.wire-step,.wire-box span{color:#cfcfcf!important}
 @media (max-width:760px){h1,.hero h1{font-size:clamp(40px,10vw,50px)!important}}
+
+/* Labels: regular weight, no bold (style guide v3) */
+.eyebrow,.tier-tag,.placeholder-kicker,.placeholder-note,.caption-example,.control-caption,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage,.ladder thead th:first-child,.background-intro>p.eyebrow,.founder-copy>p.eyebrow,.why-section>p.eyebrow,.section-intro.eyebrow,.caption-example strong,.clip-card p strong{font-weight:400!important}
