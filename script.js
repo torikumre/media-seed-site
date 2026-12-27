@@ -3,7 +3,7 @@ const nav = document.querySelector('.main-nav');
 menuButton?.addEventListener('click', () => {
   const expanded = menuButton.getAttribute('aria-expanded') === 'true';
   menuButton.setAttribute('aria-expanded', String(!expanded));
-  menuButton.querySelector('.sr-only').textContent = expanded ? 'Open menu' : 'Close menu';
+  menuButton.querySelector('.sr-only').textContent = expanded ? 'Open Menu' : 'Close Menu';
   nav.classList.toggle('menu-open', !expanded);
 });
 document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => {
@@ -21,7 +21,7 @@ document.querySelectorAll('[data-placeholder-player] .sound-toggle').forEach(but
   const soundOn = button.getAttribute('aria-pressed') !== 'true';
   button.setAttribute('aria-pressed', String(soundOn));
   button.setAttribute('aria-label', soundOn ? 'Sound on. Video footage not yet supplied' : 'Turn sound on');
-  button.firstElementChild.textContent = soundOn ? 'Sound on' : 'Sound off';
+  button.firstElementChild.textContent = soundOn ? 'Sound On' : 'Sound Off';
 }));
 
 const player = document.querySelector('.player-dialog');
@@ -32,7 +32,7 @@ document.querySelector('.dialog-play')?.addEventListener('click', event => {
   event.currentTarget.textContent = event.currentTarget.textContent === 'Play' ? 'Pause' : 'Play';
 });
 document.querySelector('.dialog-sound')?.addEventListener('click', event => {
-  event.currentTarget.textContent = event.currentTarget.textContent === 'Sound on' ? 'Sound off' : 'Sound on';
+  event.currentTarget.textContent = event.currentTarget.textContent === 'Sound On' ? 'Sound Off' : 'Sound On';
 });
 
 const stickyCta = document.querySelector('.mobile-sticky-cta');
@@ -94,7 +94,7 @@ document.querySelectorAll('[data-hero-player]').forEach(frame => {
     if (!video.muted && video.paused) video.play();
     sound.setAttribute('aria-pressed', String(!video.muted));
     sound.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
-    sound.firstElementChild.textContent = video.muted ? 'Sound off' : 'Sound on';
+    sound.firstElementChild.textContent = video.muted ? 'Sound Off' : 'Sound On';
   });
 });
 
