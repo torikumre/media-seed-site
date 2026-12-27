@@ -843,3 +843,18 @@ main h2,.final-cta h2,.page-cta h2,.why-section h2,.proof-card h2{font-size:var(
 
 /* Labels: regular weight, no bold (style guide v3) */
 .eyebrow,.tier-tag,.placeholder-kicker,.placeholder-note,.caption-example,.control-caption,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage,.ladder thead th:first-child,.background-intro>p.eyebrow,.founder-copy>p.eyebrow,.why-section>p.eyebrow,.section-intro.eyebrow,.caption-example strong,.clip-card p strong{font-weight:400!important}
+
+/* Growth ladder on phones: names and prices fit, row titles on one line */
+@media(max-width:760px){
+  .ladder thead th{padding:14px 2px!important}
+  .ladder-stage{font-size:20px!important;letter-spacing:-.02em!important;white-space:nowrap}
+  .ladder-price{font-size:var(--fs-label)!important;white-space:nowrap;letter-spacing:-.01em}
+  .ladder tbody th{font-size:var(--fs-small)!important;padding:14px 12px 2px!important}
+  .ladder td{padding:8px 2px 14px!important}
+  .ladder td small{font-size:var(--fs-label)!important}
+}
+
+/* Placeholder titles stay on one line in every card */
+.placeholder-title{white-space:nowrap}
+.media-placeholder{justify-content:center}
+.trade-proof-card .placeholder-title{white-space:normal;text-wrap:balance}
