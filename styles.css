@@ -621,3 +621,140 @@ div.steps-invite:hover{background:var(--ink)}
 .steps-invite-arrow.text-link:hover{color:var(--ink)}
 @media(max-width:760px){.steps-invite .steps-invite-arrow{display:inline-block;grid-column:2}}
 .steps-invite .steps-invite-arrow.text-link{justify-self:start;width:max-content}
+
+/* ===================== Icons + infographics (blueprint style: 1.5px lines, ink + butter accent) ===================== */
+.ic{width:22px;height:22px;flex:0 0 auto;stroke:currentColor;vertical-align:middle}
+.ic-inside{display:inline-block;width:26px;height:26px;margin:0 2px 0 0;color:var(--ink)}
+.inside-item .inside-item-heading{flex-wrap:wrap}
+
+.invite-list li{position:relative;padding-left:38px}
+.ic-invite{position:absolute;left:0;top:16px;width:24px;height:24px;color:var(--butter)}
+.invite-list li:first-child .ic-invite{top:0}
+
+/* 1. How homeowners vet you */
+.vet{margin:40px 0 0;display:grid;gap:26px}
+.vet-label{margin:0 0 14px;font:600 11px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.vet ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.vet ol:before{content:"";position:absolute;left:17px;right:calc(25% - 17px);top:17px;height:0;border-top:1.5px solid var(--ink)}
+.vet li{position:relative;padding-right:18px}
+.vet-node{position:relative;z-index:1;display:grid;place-items:center;width:34px;height:34px;margin:0 0 12px;border:1.5px solid var(--ink);border-radius:50%;background:var(--white);font:600 12px/1 var(--sans);color:var(--ink)}
+.vet-node.vet-win{background:var(--butter)}
+.vet li strong{display:block;font-size:16px;line-height:1.3;color:var(--ink)}
+.vet li span:not(.vet-node){display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.vet-bad{opacity:.55}
+.vet-bad .vet-label{color:var(--muted)}
+.vet-bad ol{grid-template-columns:repeat(4,1fr)}
+.vet-bad ol:before{left:calc(25% + 17px);right:calc(50% - 17px);border-top-style:dashed;border-color:var(--muted)}
+.vet-bad li:first-child{grid-column:2}
+.vet-bad .vet-node{border-style:dashed;border-color:var(--muted);color:var(--muted)}
+.vet-bad li strong{color:var(--muted);font-weight:600}
+@media(max-width:760px){
+  .vet ol,.vet-bad ol{grid-template-columns:1fr;gap:16px}
+  .vet ol:before,.vet-bad ol:before{left:17px;right:auto;top:17px;bottom:17px;height:auto;border-top:0;border-left:1.5px solid var(--ink)}
+  .vet-bad ol:before{border-left-style:dashed;border-color:var(--muted)}
+  .vet li{display:grid;grid-template-columns:34px 1fr;column-gap:14px;padding:0}
+  .vet-node{grid-row:span 2;margin:0}
+  .vet-bad li:first-child{grid-column:auto}
+}
+
+/* 2. One quiet visit = one month of proof */
+.visit{margin:0}
+.visit-title{margin:0 0 14px;font:600 11px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.visit-split{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:14px}
+.visit-box{padding:18px;border:1.5px solid var(--ink);border-radius:8px;background:var(--white)}
+.visit-out{background:var(--ink);color:var(--white)}
+.visit-head{margin:0 0 12px;font:600 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.visit-out .visit-head{color:var(--butter)}
+.visit-box ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.visit-box li{display:flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.45;color:var(--ink)}
+.visit-out li{color:var(--white)}
+.visit-out .ic{color:var(--butter)}
+.visit-arrow{display:grid;place-items:center;color:var(--ink)}
+.visit-arrow .ic{width:28px;height:28px}
+@media(max-width:900px){.visit-split{grid-template-columns:1fr}.visit-arrow .ic{transform:rotate(90deg)}}
+
+/* 3. Growth ladder */
+.ladder{margin:0 0 32px}
+.ladder-title{margin:0 0 14px;font:600 11px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.ladder-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px solid var(--ink);border-radius:10px}
+.ladder table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px}
+.ladder th,.ladder td{padding:14px 16px;border-bottom:1px solid var(--rule);text-align:center;vertical-align:middle}
+.ladder tbody tr:last-child th,.ladder tbody tr:last-child td{border-bottom:0}
+.ladder thead th{background:var(--ink);color:var(--white);border-bottom:0}
+.ladder thead th:first-child{text-align:left;font:600 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--butter)}
+.ladder-stage{display:block;font:700 18px/1.2 var(--serif)}
+.ladder-price{display:block;margin-top:3px;font-size:12px;color:#bdbdbd}
+.ladder tbody th{text-align:left;font-weight:600;color:var(--ink);position:sticky;left:0;background:var(--white)}
+.ladder td small{display:block;margin-top:5px;font-size:12px;color:var(--muted)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:1.5px solid var(--ink)}
+.dot.on{background:var(--ink)}
+.dot.off{background:transparent;border-color:#bdbdbd}
+.ladder tbody tr:nth-child(even) td,.ladder tbody tr:nth-child(even) th{background:var(--soft)}
+@media(max-width:760px){.ladder th,.ladder td{padding:12px 10px}.ladder tbody th{min-width:150px}}
+
+/* 4. Behind the Walls wiring diagram */
+
+.wiring{grid-column:1/-1;margin:10px 0 0;padding-top:28px;border-top:1px solid #3a3a3a;display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:0 44px;align-items:center;color:var(--white)}
+.wire-step{margin:0 0 10px;font:600 10px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#9a9a9a}
+.wire-box{position:relative;display:grid;grid-template-columns:24px 1fr;column-gap:10px;align-items:center;padding:12px 14px;border:1.5px solid #6a6a6a;border-radius:8px;background:#161616}
+.wire-box .ic{grid-row:span 2;color:var(--butter)}
+.wire-box strong{font-size:14px;line-height:1.3;color:var(--white)}
+.wire-box span{font-size:12px;color:#a8a8a8}
+.wire-route ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;position:relative}
+.wire-route ul:before,.wire-route ul:after{content:"";position:absolute;top:30px;bottom:30px;border-left:1.5px solid #6a6a6a}
+.wire-route ul:before{left:-22px}
+.wire-route ul:after{right:-22px}
+.wire-route li:before,.wire-route li:after{content:"";position:absolute;top:50%;width:22px;border-top:1.5px solid #6a6a6a}
+.wire-route li:before{left:-23.5px}
+.wire-route li:after{right:-23.5px}
+.wire-in .wire-box:after{content:"";position:absolute;top:50%;right:-23.5px;width:22px;border-top:1.5px solid #6a6a6a}
+.wire-out .wire-box:before{content:"";position:absolute;top:50%;left:-23.5px;width:22px;border-top:1.5px solid #6a6a6a}
+.wire-approve{grid-template-columns:24px 1fr;border:2.5px solid var(--butter);background:transparent}
+.wire-approve strong{font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--butter)}
+.wire-caption{margin:10px 0 0;font-size:13px;line-height:1.5;color:#cfcfcf}
+.wire-in,.wire-out{align-self:center}
+.wire-in .wire-step,.wire-out .wire-step{margin-top:0}
+@media(max-width:900px){
+  .wiring{grid-template-columns:1fr;gap:28px}
+  .wire-route ul:before,.wire-route ul:after,.wire-route li:before,.wire-route li:after{display:none}
+  .wire-in .wire-box:after,.wire-out .wire-box:before{display:none}
+  .wire-route ul{padding-left:18px;border-left:1.5px solid #6a6a6a}
+}
+
+/* 5. Call to content roadmap */
+.roadmap{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:auto;column-gap:28px;row-gap:0;position:relative}
+.roadmap>li:nth-child(-n+3):after{content:"";position:absolute;left:46px;width:calc(100% - 46px + 28px);top:23px;border-top:1.5px solid var(--ink)}
+.roadmap li{position:relative}
+.rm-node{position:relative;z-index:1;display:grid;place-items:center;width:46px;height:46px;margin:0 0 16px;border:1.5px solid var(--ink);border-radius:50%;background:var(--white);font:italic 600 17px/1 var(--serif);color:var(--ink)}
+.roadmap li:nth-child(4) .rm-node{background:var(--butter)}
+.roadmap h3{margin:0 0 6px;font:700 19px/1.25 var(--serif);color:var(--ink)}
+.roadmap p{margin:0;font-size:15px;line-height:1.55;color:var(--body)}
+.rm-branch{grid-column:4;margin-top:24px;padding:0}
+.rm-branch:before{content:"";position:absolute;left:22px;top:-22px;height:22px;border-left:1.5px dashed var(--muted)}
+.rm-branch .rm-node{border-style:dashed;border-color:var(--muted);color:var(--muted);background:var(--white)}
+.rm-tag{margin:0 0 4px!important;font:600 10px/1.4 var(--sans)!important;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)!important}
+.rm-branch h3{color:var(--ink)}
+.rm-branch .text-link{display:inline-block;margin-top:8px;font-size:14px}
+@media(max-width:760px){
+  .roadmap{grid-template-columns:1fr;row-gap:24px}
+  .roadmap>li:nth-child(-n+3):after{left:22px;top:46px;width:0;height:calc(100% - 22px);border-top:0;border-left:1.5px solid var(--ink)}
+  .roadmap li{display:grid;grid-template-columns:46px 1fr;column-gap:16px;align-items:start}
+  .roadmap li>*:not(.rm-node){grid-column:2}
+  .rm-node{grid-row:1 / span 4;margin:0}
+  .rm-branch{grid-column:auto;margin-top:0;padding:0}
+  .rm-branch:before{left:22px;top:-26px;height:26px}
+  .rm-branch .rm-node{margin-top:0}
+}
+
+@media(max-width:760px){
+  .ladder-scroll{overflow:visible}
+  .ladder table,.ladder thead,.ladder tbody{display:block;min-width:0}
+  .ladder tr{display:grid;grid-template-columns:repeat(4,1fr)}
+  .ladder thead th:first-child{display:none}
+  .ladder thead th{padding:12px 4px}
+  .ladder-stage{font-size:16px}
+  .ladder-price{font-size:11px}
+  .ladder tbody th{grid-column:1/-1;position:static;min-width:0;padding:14px 14px 2px;border-bottom:0;font-size:14px}
+  .ladder td{padding:8px 4px 14px}
+  .ladder td small{font-size:11px}
+}
