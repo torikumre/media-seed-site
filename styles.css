@@ -915,3 +915,36 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 @media(max-width:760px){.mobile-sticky-cta{display:flex!important}body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}}
 /* Homepage has no bottom CTA bar, so no extra bottom space */
 @media(max-width:760px){body:not(:has(.mobile-sticky-cta)){padding-bottom:0}}
+
+/* ===== Infographic cleanup v2 ===== */
+/* Icons line up with the middle of their text */
+.visit-box li{align-items:center!important;gap:12px!important}
+.visit-box li .ic{flex:0 0 22px;width:22px;height:22px;margin:0!important}
+
+/* Homeowner vetting: two clean cards, nodes centered on their text */
+.vet{display:grid!important;grid-template-columns:1.4fr 1fr;gap:16px!important;margin-top:32px!important}
+.vet-track{padding:24px;border-radius:10px}
+.vet-good{background:var(--white);border:1px solid var(--rule)}
+.vet-bad{background:var(--soft);opacity:1!important}
+.vet .vet-label{margin:0 0 18px!important}
+.vet ol,.vet-bad ol{display:grid!important;grid-template-columns:1fr!important;gap:18px!important}
+.vet ol:before,.vet-bad ol:before{display:none!important}
+.vet li{display:grid!important;grid-template-columns:32px 1fr!important;column-gap:14px!important;align-items:center;padding:0!important}
+.vet li .vet-node{grid-row:1 / span 2;align-self:center;width:32px!important;height:32px!important;margin:0!important;border-width:1.5px!important}
+.vet li strong{grid-column:2;line-height:1.35!important}
+.vet li span:not(.vet-node){grid-column:2;margin-top:2px!important;line-height:1.4}
+.vet-bad .vet-node{border-style:solid!important;border-color:var(--rule)!important;background:var(--white)!important;color:var(--muted)!important}
+.vet-bad .vet-node .ic-arrow{width:14px;height:14px;margin:0}
+.vet-bad li strong{font-weight:400!important;color:var(--body)!important}
+@media(max-width:760px){.vet{grid-template-columns:1fr!important}.vet-track{padding:20px}}
+
+/* Growth ladder on phones: title and its dots read as one row */
+@media(max-width:760px){
+  .ladder tbody tr td{border-top:0!important}
+  .ladder tbody th{padding:16px 14px 4px!important}
+  .ladder td{padding:6px 2px 16px!important}
+  .ladder td small{display:block;margin-top:6px;line-height:1.3}
+}
+.vet-bad li .vet-node{grid-row:1!important}
+@media(max-width:760px){.ladder tbody tr+tr td{border-top:0!important}}
+.vet-bad li,.vet-bad li:first-child{grid-column:auto!important}
