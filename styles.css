@@ -579,3 +579,15 @@ html,body{overflow-x:hidden}
 .nav-cta{white-space:nowrap;flex-shrink:0}
 @media(max-width:380px){.nav-cta{padding:9px 11px;font-size:12px}.mobile-wordmark img{width:118px}}
 @media(max-width:340px){.mobile-wordmark img{width:104px}.nav-cta{padding:8px 9px;font-size:11.5px}}
+
+/* "Text or call Tori" CTA: tap reveals Call / Text, booking form stays one tap away */
+.contact-choice{display:inline-flex;flex-direction:column;align-items:flex-start;gap:12px}
+.contact-choice-toggle{white-space:nowrap}
+.contact-choice-menu{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.contact-choice-menu .button{white-space:nowrap}
+.contact-choice-menu .button-secondary{border:1.5px solid var(--ink)}
+.contact-choice.open .contact-choice-toggle{display:none}
+.contact-choice.open .contact-choice-menu{animation:choice-in .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes choice-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.contact-choice-book{flex-basis:100%;margin-top:2px}
+@media(max-width:760px){.contact-choice,.contact-choice-menu{width:100%}.contact-choice-toggle,.contact-choice-menu .button{width:100%;justify-content:center;text-align:center}}
