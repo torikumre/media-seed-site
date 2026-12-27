@@ -825,3 +825,18 @@ main p strong{font-size:inherit}
 .ticker{font-size:14px!important}
 .wire-approve strong{text-transform:none!important;letter-spacing:0!important}
 .intro-top,.intro-foot,.intro-foot span,.intro-top span{text-transform:none!important;letter-spacing:.02em!important;font-size:13px!important}
+
+/* ===== STYLE GUIDE LOCK: every size and color maps to the Media Seed style guide ===== */
+.hero h1,h1{font-size:clamp(46px,6vw,68px)!important}
+main h2,.final-cta h2,.page-cta h2,.why-section h2,.proof-card h2{font-size:var(--h2)!important}
+.about-facts h2,.process-list h2{font-size:var(--fs-h3)!important}
+.media-control span,.open-player,.footer-base p,.placeholder-kicker,.placeholder-note{font-size:var(--fs-label)!important}
+.header-contact a{font-size:var(--fs-small)!important}
+.ticker-group strong{font-size:14px!important}
+.footer-slogan{font-size:20px!important}
+.footer-est{font-family:var(--sans)!important;font-style:normal!important;font-size:var(--fs-small)!important}
+.placeholder-title,.tier-label{color:var(--ink)!important}
+.inside-number,.process-number,.tier-tag{color:var(--body)!important}
+.placeholder-kicker,.placeholder-note{color:var(--muted)!important}
+.ladder-price,.invite-list li span,.invite-note,.wire-step,.wire-box span{color:#cfcfcf!important}
+@media (max-width:760px){h1,.hero h1{font-size:clamp(40px,10vw,50px)!important}}
