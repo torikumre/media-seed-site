@@ -283,3 +283,14 @@ document.querySelectorAll('[data-hero-player], [data-video]').forEach(frame => {
   const loop = () => { cx += (x - cx) * 0.22; cy += (y - cy) * 0.22; dot.style.transform = `translate3d(${cx}px, ${cy}px, 0)`; requestAnimationFrame(loop); };
   loop();
 })();
+
+// "Text or call Tori": first tap reveals Call / Text choices (the link still opens the booking page if JS is off)
+document.querySelectorAll('[data-contact-choice]').forEach(box => {
+  const toggle = box.querySelector('.contact-choice-toggle');
+  const menu = box.querySelector('.contact-choice-menu');
+  toggle.addEventListener('click', e => {
+    e.preventDefault();
+    box.classList.add('open'); menu.hidden = false; toggle.setAttribute('aria-expanded', 'true');
+    menu.querySelector('a').focus({ preventScroll: true });
+  });
+});
