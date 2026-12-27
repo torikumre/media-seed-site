@@ -864,3 +864,6 @@ main h2,.final-cta h2,.page-cta h2,.why-section h2,.proof-card h2{font-size:var(
 .inside-number,.process-number,.rm-node,.number,.kinetic,.kinetic *,.footer-slogan,.footer-slogan *,.ticker-group strong,.ticker strong{font-family:var(--serif)!important;font-style:italic!important;font-weight:400!important}
 h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;font-weight:700!important}
 .eyebrow,.vet-label,.visit-title,.visit-head,.ladder-title,.wire-step,.rm-tag,.invite-tag,.growth-stage,.growth-stage span,.tier-tag,.placeholder-kicker,.placeholder-note,.caption-example,.control-caption,.background-intro>p.eyebrow,.founder-copy>p.eyebrow,.why-section>p.eyebrow,.section-intro.eyebrow{font-weight:400!important;-webkit-text-stroke:0!important;letter-spacing:.04em!important}
+
+/* ===== LETTER SPACING: one setting everywhere (normal) ===== */
+*,*::before,*::after{letter-spacing:normal!important}
