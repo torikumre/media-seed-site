@@ -747,7 +747,8 @@ div.steps-invite:hover{background:var(--ink)}
 }
 
 @media(max-width:760px){
-  .ladder-scroll{overflow:visible}
+  .ladder-scroll{overflow:hidden}
+  .ladder thead tr{background:var(--ink)}
   .ladder table,.ladder thead,.ladder tbody{display:block;min-width:0}
   .ladder tr{display:grid;grid-template-columns:repeat(4,1fr)}
   .ladder thead th:first-child{display:none}
@@ -758,3 +759,7 @@ div.steps-invite:hover{background:var(--ink)}
   .ladder td{padding:8px 4px 14px}
   .ladder td small{font-size:11px}
 }
+
+/* Ladder: clip everything to the rounded frame */
+.ladder-scroll{border-radius:10px;isolation:isolate}
+.ladder table{border-radius:8px}
