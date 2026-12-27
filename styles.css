@@ -591,3 +591,33 @@ html,body{overflow-x:hidden}
 @keyframes choice-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .contact-choice-book{flex-basis:100%;margin-top:2px}
 @media(max-width:760px){.contact-choice,.contact-choice-menu{width:100%}.contact-choice-toggle,.contact-choice-menu .button{width:100%;justify-content:center;text-align:center}}
+
+/* Proof Shoot: kill the #1 objection */
+.proof-assure{margin:14px 0 0;padding:10px 0 10px 14px;border-left:3px solid var(--butter);font:600 15px/1.5 var(--sans);color:var(--ink)}
+
+/* Founder block */
+.founder{display:grid;grid-template-columns:minmax(200px,320px) 1fr;gap:40px;align-items:center;margin:40px 0 48px}
+.founder-photo{margin:0;border-radius:10px;overflow:hidden;background:var(--soft);aspect-ratio:720/880}
+.founder-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.founder-copy h3{margin:6px 0 12px;font:700 clamp(28px,3vw,38px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.founder-copy>p{max-width:560px;font-size:17px;line-height:1.6;color:var(--body)}
+.founder-link{margin:14px 0 0}
+.learn-instead{max-width:560px;margin:26px 0 0;padding:18px 20px;background:var(--soft);border-radius:8px}
+.learn-instead p{margin:0 0 8px;font-size:15px;line-height:1.55;color:var(--body)}
+.learn-instead strong{color:var(--ink)}
+@media(max-width:760px){.founder{grid-template-columns:1fr;gap:22px;margin:28px 0 36px}.founder-photo{max-width:340px}}
+
+/* Footer founder line */
+.footer-founder{margin:12px 0 0;font-size:13px;line-height:1.6;color:var(--muted)}
+.footer-founder a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--butter);text-decoration-thickness:2px;text-underline-offset:3px}
+
+/* Only buttons/links are tappable: ticker and invite strip are no longer whole-area links */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.sr-only:focus{position:static;width:auto;height:auto;clip:auto;margin:0;padding:0 12px}
+.ticker a{color:var(--butter);text-decoration:none}
+div.steps-invite{cursor:default}
+div.steps-invite:hover{background:var(--ink)}
+.steps-invite-arrow.text-link{color:var(--white);font-size:15px;white-space:nowrap;background-image:linear-gradient(var(--butter),var(--butter));background-size:100% 2px;background-position:0 100%}
+.steps-invite-arrow.text-link:hover{color:var(--ink)}
+@media(max-width:760px){.steps-invite .steps-invite-arrow{display:inline-block;grid-column:2}}
+.steps-invite .steps-invite-arrow.text-link{justify-self:start;width:max-content}
