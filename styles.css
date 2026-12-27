@@ -910,3 +910,6 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 
 /* Buttons never wait on an animation: always visible right away */
 .button,.hero-actions,.final-actions,.pricing-actions,.contact-choice,.rv:has(> .button),.mobile-sticky-cta{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important;animation:none!important;transition-property:background-color,color,border-color!important}
+
+/* Phone CTA bar always stays on screen */
+@media(max-width:760px){.mobile-sticky-cta{display:flex!important}body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}}
