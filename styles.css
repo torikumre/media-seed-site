@@ -948,3 +948,34 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 .vet-bad li .vet-node{grid-row:1!important}
 @media(max-width:760px){.ladder tbody tr+tr td{border-top:0!important}}
 .vet-bad li,.vet-bad li:first-child{grid-column:auto!important}
+
+/* ===== Desktop: vetting diagram spans the full width ===== */
+@media(min-width:761px){
+  .why-section{align-items:end!important;row-gap:48px!important}
+  .why-section .vet{grid-column:1 / -1;grid-template-columns:2.6fr 1fr!important;gap:16px!important;margin-top:0!important}
+  .vet-good ol{grid-template-columns:repeat(4,1fr)!important;gap:20px!important;position:relative}
+  .vet-good ol:before{display:block!important;content:"";position:absolute;left:16px;right:calc(25% - 4px);top:16px;height:0;border-top:1.5px solid var(--ink);border-left:0!important}
+  .vet-good li{grid-template-columns:1fr!important;align-items:start!important;row-gap:12px}
+  .vet-good li .vet-node{grid-row:auto!important;justify-self:start;position:relative;z-index:1;background:var(--white)}
+  .vet-good li .vet-node.vet-win{background:var(--butter)}
+  .vet-good li strong,.vet-good li span:not(.vet-node){grid-column:1!important}
+  .vet-good li span:not(.vet-node){margin-top:-8px!important}
+  .vet-track{display:flex;flex-direction:column}
+  .vet-bad ol{flex:1;align-content:center}
+}
+@media(min-width:761px){
+  .vet-good ol{align-items:start!important}
+  .vet-good li{align-content:start!important;row-gap:4px!important}
+  .vet-good li .vet-node{margin-bottom:12px!important}
+  .vet-good li span:not(.vet-node){margin-top:0!important}
+}
+
+/* ===== Desktop: Proof Shoot card in two columns, button under the offer ===== */
+@media(min-width:761px){
+  .proof-card{grid-template-columns:1fr 1.3fr!important;grid-template-rows:auto auto;column-gap:56px!important;row-gap:28px!important;align-items:start!important;padding:48px!important}
+  .proof-card>div:first-child{grid-column:1;grid-row:1}
+  .proof-card>.visit{grid-column:2;grid-row:1 / span 2;align-self:center;margin:0!important}
+  .proof-card>.button{grid-column:1;grid-row:2;justify-self:start;align-self:start}
+  .proof-card .visit-split{display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:stretch!important;gap:16px!important}
+  .proof-card .visit-arrow{align-self:center}
+}
