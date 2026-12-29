@@ -157,7 +157,7 @@ document.querySelectorAll('[data-hero-player]').forEach(frame => {
   tagAll('.proof-card', 'rv-tilt');
   tagAll('.invite-card, .steps-invite', 'rv-open');
   tagAll('.roadmap > li, .vet-good li', 'rv-drop');
-  tagAll('.vet-bad, .ladder, .visit, .wiring', 'rv-text');
+  tagAll('.vet-bad, .ladder, .visit, .flow', 'rv-text');
 
   // Headings: split into letters, each section gets its own entrance
   const effects = ['fx-drop', 'fx-scatter', 'fx-flip', 'fx-focus', 'fx-skew', 'fx-rise'];

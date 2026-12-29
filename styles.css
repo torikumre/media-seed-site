@@ -948,3 +948,28 @@ h1 em,h2 em,h3 em,h1 i,h2 i,h1 .mark em,h2 .mark em{font-style:italic!important;
 .vet-bad li .vet-node{grid-row:1!important}
 @media(max-width:760px){.ladder tbody tr+tr td{border-top:0!important}}
 .vet-bad li,.vet-bad li:first-child{grid-column:auto!important}
+
+/* ===== Behind the Walls flow: setup steps + daily loop ===== */
+.flow{grid-column:1/-1;margin:10px 0 0;padding-top:32px;border-top:1px solid #3a3a3a;color:var(--white)}
+.flow-lane{margin:0 0 16px;font:400 var(--fs-label)/1.4 var(--sans);color:var(--white)}
+.flow-steps{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.flow-steps:before{content:"";position:absolute;left:16px;right:calc(25% - 4px);top:16px;border-top:1.5px solid #6a6a6a}
+.flow-steps li{display:grid;align-content:start;row-gap:4px;position:relative}
+.flow-node{position:relative;z-index:1;display:grid;place-items:center;width:32px;height:32px;margin-bottom:12px;border:1.5px solid var(--white);border-radius:50%;background:var(--ink);font:700 var(--fs-label)/1 var(--sans);color:var(--white)}
+.flow-node.flow-win{background:var(--butter);border-color:var(--butter);color:var(--ink)}
+.flow-steps strong,.flow-box strong{font:700 var(--fs-body)/1.4 var(--sans);color:var(--white)}
+.flow-steps li>span:not(.flow-node),.flow-box span{font:400 var(--fs-small)/1.45 var(--sans);color:#cfcfcf}
+.flow-daily{display:grid;grid-template-columns:1fr auto 1.4fr auto 1fr;align-items:stretch;gap:14px}
+.flow-box{display:grid;align-content:center;row-gap:4px;padding:16px 18px;border:1.5px solid #6a6a6a;border-radius:8px;background:#161616}
+.flow-approve{border-color:var(--butter);background:transparent}
+.flow-approve strong{color:var(--butter)}
+.flow-arrow{align-self:center;display:grid;place-items:center;color:#cfcfcf}
+.flow-arrow .ic-arrow{width:22px;height:22px;margin:0}
+@media(max-width:760px){
+  .flow-steps{grid-template-columns:1fr;gap:18px}
+  .flow-steps:before{left:16px;right:auto;top:16px;bottom:16px;border-top:0;border-left:1.5px solid #6a6a6a}
+  .flow-steps li{grid-template-columns:32px 1fr;column-gap:14px;row-gap:2px}
+  .flow-node{grid-row:1 / span 2;margin:0}
+  .flow-daily{grid-template-columns:1fr}
+  .flow-arrow{transform:rotate(90deg);justify-self:start;margin-left:6px}
+}
